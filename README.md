@@ -21,7 +21,7 @@
 ║  CLASS ......... IT TECHNICIAN / JUNIOR DEV    ║
 ║  GUILD ......... COMPUTER ENGINEERING · UGS    ║
 ║  BASE .......... ANGOLA                        ║
-║  LEVEL ........ 01  [■■■□□□□□□□]  XP GROWING   ║
+║  LEVEL ........ 03  [■■■■■■■■□□]  XP GROWING   ║
 ╚════════════════════════════════════════════════╝
 ```
 
