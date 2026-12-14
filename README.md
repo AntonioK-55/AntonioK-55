@@ -70,10 +70,5 @@ I enjoy understanding how technology works and turning ideas into useful things 
 [![X](https://img.shields.io/badge/X-0D0221?style=for-the-badge&logo=x&logoColor=FFFFFF)](https://x.com/kandafarts)
 [![Email](https://img.shields.io/badge/E--MAIL-0D0221?style=for-the-badge&logo=gmail&logoColor=EA4355)](mailto:anthonykandaa@gmail.com)
 
-</div>
-
-- **Phone:** [+244 922 959 813](tel:+244922959813) · [+244 924 483 656](tel:+244924483656)
-
-<div align="center">
 
 `THANKS FOR PLAYING_` · Made with curiosity and a desire to learn.
